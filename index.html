@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Community Event Registration</h1>
+    <form class="event-form">
+      <div class="information">
+        Name : <br>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required /><br><br>
+        Mobile No. : <br>
+        <input type="text" id="name" name="Mobile Number" placeholder="Mobile Number" required /><br><br>
+        Qualification:<br>
+        <input type="text" id="name" name="Qualification" placeholder="Qualification" required />
+      </div>
+      <br>
+
+      <div class="form-group">
+       Email address: <br>
+        <input type="email" id="email" name="email" placeholder="Email" required />
+    <br>
+    <br>
+         Location:<br>
+         <input type="palce" id="place" name="email" placeholder="Place" required />
+         <br>
+         <br>
+         Age:<br>
+         <input type="age" id="age" name="age" placeholder="Age" required />
+      </div>
+      <br>
+     
+      <div class="form-group">
+        <label for="event">Select Event</label><br>
+        <select id="event" name="event">
+          <option value="Choose an Event"></option>
+          <option value="music">Music Workshop</option>
+          <option value="art">Art Exhibition</option>
+          <option value="sports">Sports Meet</option>
+          <option value="games">games</option>
+        </select>
+      </div><br>
+    <div class="comment">
+        <label for="comments">Additional Comments</label><br>
+        <textarea id="comments" name="comments" placeholder="Write something..."></textarea>
+      </div><br>
+      <div class="btn-group">
+        <button type="submit" class="btn submit-btn">Register</button>
+        <button type="reset" class="btn reset-btn">Clear</button>
+      </div>
+    </form>
+  </div>
+  </table>
+</body>
+</html>
